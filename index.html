@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoStream</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body>
+    <header>
+
+
+        <div class="logo">
+            <img src="static/img/youtube.png" alt="Logo">
+            <h2>VideoStream</h2>
+        </div>
+
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Explorar</a>
+            <a href="#">Mi lista</a>
+        </nav>
+
+        <div class="buscador">
+            <input type="text" placeholder="Buscar">
+        </div>
+
+        <div class="usuario">
+            <button>
+                <img src="static/img/notificacion.png" alt="Notificaciones">
+            </button>
+
+            <button>
+                <img src="static/img/perfil.png" alt="Perfil">
+            </button>
+        </div>
+
+
+    </header>
+
+
+    <main>
+
+        <section class="contenido-video">
+
+
+
+            <div class="reproductor">
+
+                <video controls class="video-principal">
+                    <source src="videos/lagos.mp4" type="video/mp4">
+                    Tu navegador no admite videos.
+                </video>
+
+            </div>
+
+
+
+            <div class="informacion-video">
+
+                <h2>Lagos y montañas</h2>
+
+                <p>95 mil visualizaciones · 10 abr 2024</p>
+
+
+                <div class="acciones-video">
+
+                    <button>
+                        <img src="static/img/pulgares-hacia-arriba.png" alt="Me gusta">
+                        4,8 K
+                    </button>
+
+                    <button>
+                        <img src="static/img/pulgar-hacia-abajo.png" alt="No me gusta">
+                        120
+                    </button>
+
+                    <button>
+                        <img src="static/img/delantero.png" alt="Compartir">
+                        Compartir
+                    </button>
+
+                    <button>
+                        <img src="static/img/mas.png" alt="Añadir a la cola">
+                        Añadir a la cola
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="canal">
+
+                <div class="datos-canal">
+                    <div class="foto-canal"></div>
+
+                    <div>
+                        <h4>VideoStream</h4>
+                        <p>1,2 M de suscriptores</p>
+                    </div>
+                </div>
+
+                <button>Suscribirse</button>
+
+            </div>
+
+
+            <div class="descripcion">
+
+                <p>
+                    Un recorrido por los lagos más hermosos
+                    de la Patagonia y sus paisajes.
+                </p>
+
+                <a href="#">Mostrar más</a>
+
+            </div>
+
+        </section>
+
+
+        <aside class="barra-lateral">
+
+
+            <section class="cola">
+
+                <div class="titulo-seccion">
+                    <h3>Siguiente en la cola</h3>
+                    <button>Limpiar cola</button>
+                </div>
+
+                <div class="video-lista">
+                    <div class="miniatura"></div>
+
+                    <div class="datos-video">
+                        <h4>Explorando la Patagonia</h4>
+                        <p>VideoStream</p>
+                        <p>120 mil visualizaciones</p>
+                    </div>
+
+                    <button>
+                        <img src="static/img/x.png" alt="Añadir a la cola">
+                    </button>
+                </div>
+
+                <div class="video-lista">
+                    <div class="miniatura"></div>
+
+                    <div class="datos-video">
+                        <h4>Comida callejera</h4>
+                        <p>VideoStream</p>
+                        <p>98 mil visualizaciones</p>
+                    </div>
+
+                    <button>
+                        <img src="static/img/x.png" alt="Añadir a la cola">
+                    </button>
+                </div>
+
+                <div class="video-lista">
+                    <div class="miniatura"></div>
+
+                    <div class="datos-video">
+                        <h4>Ciudades del mundo</h4>
+                        <p>VideoStream</p>
+                        <p>210 mil visualizaciones</p>
+                    </div>
+
+                    <button>
+                        <img src="static/img/x.png" alt="Añadir a la cola">
+                    </button>
+                </div>
+
+            </section>
+
+
+            <section class="recomendados">
+
+                <h3>Recomendados</h3>
+
+                <div class="video-lista">
+                    <div class="miniatura"></div>
+
+                    <div class="datos-video">
+                        <h4>Rutas de trekking</h4>
+                        <p>VideoStream</p>
+                        <p>80 mil visualizaciones</p>
+                    </div>
+
+                    <button>
+                        <img src="static/img/mas.png" alt="Añadir a la cola">
+                    </button>
+                </div>
+
+                <div class="video-lista">
+                    <div class="miniatura"></div>
+
+                    <div class="datos-video">
+                        <h4>Fauna patagónica</h4>
+                        <p>VideoStream</p>
+                        <p>60 mil visualizaciones</p>
+                    </div>
+
+                    <button>
+                        <img src="static/img/mas.png" alt="Añadir a la cola">
+                    </button>
+                </div>
+
+                <div class="video-lista">
+                    <div class="miniatura"></div>
+
+                    <div class="datos-video">
+                        <h4>Atardeceres increíbles</h4>
+                        <p>VideoStream</p>
+                        <p>72 mil visualizaciones</p>
+                    </div>
+
+                    <button>
+                        <img src="static/img/mas.png" alt="Añadir a la cola">
+                    </button>
+                </div>
+
+            </section>
+
+        </aside>
+
+    </main>
+
+
+    <section class="mas-videos">
+
+        <h2>Más videos</h2>
+
+        <div class="lista-videos">
+
+            <div class="tarjeta-video">
+                <div class="miniatura"></div>
+                <h4>Rutas de trekking</h4>
+                <p>80 mil visualizaciones</p>
+            </div>
+
+            <div class="tarjeta-video">
+                <div class="miniatura"></div>
+                <h4>Lagos y montañas</h4>
+                <p>95 mil visualizaciones</p>
+            </div>
+
+            <div class="tarjeta-video">
+                <div class="miniatura"></div>
+                <h4>Fauna patagónica</h4>
+                <p>60 mil visualizaciones</p>
+            </div>
+
+            <div class="tarjeta-video">
+                <div class="miniatura"></div>
+                <h4>Consejos para viajar</h4>
+                <p>110 mil visualizaciones</p>
+            </div>
+
+        </div>
+
+    </section>
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>
